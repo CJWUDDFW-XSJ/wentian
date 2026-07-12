@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "tool": "deities",
+    "name": "神诞日历",
+    "version": "1.0",
+    "note": "date 为农历 MM-DD。type=lunar 按农历日期计算；type=solar_term 需引擎用 lunar-javascript 的节气接口计算公历日期。region 标注民俗归属，用于前端筛选。个别神诞各地日期略有差异，以潮汕通行为准。"
+  },
+  "entries": [
+    { "date": "01-01", "type": "lunar", "name": "春节 · 弥勒佛诞", "region": "通用", "note": "新年头炷香，拜天地祖先，讲好话" },
+    { "date": "01-04", "type": "lunar", "name": "接神日", "region": "通用", "note": "迎灶神与诸神回位，宜清晨拜" },
+    { "date": "01-09", "type": "lunar", "name": "天公生（玉皇大帝诞）", "region": "潮汕", "note": "潮汕全年最隆重，初八夜起拜天公，供品丰盛" },
+    { "date": "01-15", "type": "lunar", "name": "元宵 · 上元天官诞", "region": "通用", "note": "天官赐福，潮汕营老爷高峰期" },
+    { "date": "02-02", "type": "lunar", "name": "土地公生（福德正神诞）· 头牙", "region": "通用", "note": "生意人必拜，求一年财路" },
+    { "date": "02-19", "type": "lunar", "name": "观音诞辰", "region": "通用", "note": "求平安、求子、求姻缘皆宜" },
+    { "date": "02-25", "type": "lunar", "name": "三山国王诞", "region": "潮汕", "note": "潮汕人的守护神，海外潮人庙宇多主祀" },
+    { "date": "03-03", "type": "lunar", "name": "玄天上帝诞（北帝诞）", "region": "通用", "note": "镇宅驱邪，北方水神" },
+    { "date": "03-15", "type": "lunar", "name": "武财神赵公明诞", "region": "通用", "note": "求正财偏财，商家开市拜" },
+    { "date": "03-19", "type": "lunar", "name": "太阳公生", "region": "潮汕", "note": "潮汕拜太阳公，谢日头养万物" },
+    { "date": "03-23", "type": "lunar", "name": "妈祖诞（天后圣母诞）", "region": "潮汕", "note": "沿海最隆重，海外华埠天后宫必有庆典" },
+    { "date": "04-08", "type": "lunar", "name": "佛诞 · 浴佛节", "region": "通用", "note": "浴佛、吃斋、放生" },
+    { "date": "04-14", "type": "lunar", "name": "吕祖诞（吕洞宾）", "region": "通用", "note": "道教大仙，求签问事灵验之名最盛" },
+    { "date": "05-05", "type": "lunar", "name": "端午节", "region": "通用", "note": "祭祖、挂艾草，潮汕赛龙舟" },
+    { "date": "05-13", "type": "lunar", "name": "关帝磨刀日", "region": "通用", "note": "民谚云此日多雨，「磨刀水」主吉" },
+    { "date": "06-19", "type": "lunar", "name": "观音成道日", "region": "通用", "note": "三大观音诞之一，还愿好日子" },
+    { "date": "06-24", "type": "lunar", "name": "关帝诞", "region": "通用", "note": "求事业、求义气财，生意人重此日" },
+    { "date": "07-07", "type": "lunar", "name": "七夕 · 公婆母生", "region": "潮汕", "note": "潮汕孩子拜公婆母（床脚婆），出花园多择此日" },
+    { "date": "07-15", "type": "lunar", "name": "中元节 · 地官诞", "region": "通用", "note": "祭祖普度，潮汕称「施孤」" },
+    { "date": "08-15", "type": "lunar", "name": "中秋节", "region": "通用", "note": "潮汕拜月娘，芋头月饼供案齐全" },
+    { "date": "09-09", "type": "lunar", "name": "重阳节 · 斗母诞", "region": "通用", "note": "登高敬老，道观礼斗祈寿" },
+    { "date": "09-19", "type": "lunar", "name": "观音出家日", "region": "通用", "note": "三大观音诞之一" },
+    { "date": "10-15", "type": "lunar", "name": "下元节 · 五谷母生", "region": "潮汕", "note": "水官解厄；潮汕以新米粿品拜五谷母谢丰收" },
+    { "date": "10-29", "type": "lunar", "name": "大峰祖师诞", "region": "潮汕", "note": "潮汕善堂文化祖师，海外潮人善堂同祭" },
+    { "date": "12-16", "type": "lunar", "name": "尾牙（做牙尾）", "region": "通用", "note": "一年最后一次拜土地公，谢一年财路" },
+    { "date": "12-24", "type": "lunar", "name": "送神日（神上天）", "region": "潮汕", "note": "灶神诸神上天述职，扫舍除尘从此日始" },
+    { "date": "12-30", "type": "lunar", "name": "除夕", "region": "通用", "note": "逢农历小月为廿九；围炉、祭祖、守岁" },
+    { "date": "冬至", "type": "solar_term", "name": "冬节", "region": "潮汕", "note": "潮汕「冬节大过年」，食汤圆添一岁" }
+  ]
+}

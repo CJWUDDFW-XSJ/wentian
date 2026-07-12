@@ -1,0 +1,49 @@
+{
+  "meta": {
+    "tool": "bue",
+    "name": "掷筊问杯",
+    "version": "1.0",
+    "note": "三种杯象断语。result键值与 lib/bue.ts 纯函数返回值对应。"
+  },
+  "results": [
+    {
+      "result": "sheng",
+      "title": "圣杯",
+      "reading": "一平一弧",
+      "luck": "吉",
+      "plainMeaning": "神明应允，答案是「可以」。你心里问的这件事，方向是对的，此刻就是合适的时机。",
+      "advice": "得了圣杯就别再犹豫，也不必反复再问——问一遍是诚心，问三遍是不信。定下来，去做。",
+      "en": {
+        "title": "Sheng Bei — Divine Yes",
+        "plainMeaning": "The answer is yes. What you asked is on the right path, and the timing is right.",
+        "advice": "Don't second-guess a clear yes. Asking once shows sincerity; asking repeatedly shows doubt. Commit and act."
+      }
+    },
+    {
+      "result": "xiao",
+      "title": "笑杯",
+      "reading": "两面皆平",
+      "luck": "平",
+      "plainMeaning": "神明在笑，不是拒绝，是这个问题本身没问清楚——要么问得太笼统，要么你心里其实已经有答案，还在明知故问。",
+      "advice": "把问题改具体再掷一次：不问「我最近运气好吗」，要问「这个月接不接这单生意」。是非题问得越明白，杯落得越干脆。",
+      "en": {
+        "title": "Xiao Bei — Laughing Cup",
+        "plainMeaning": "The deities are smiling — not a no, but your question was unclear, or you already know the answer.",
+        "advice": "Rephrase and ask again. Make it a clear yes-or-no question about one specific thing, then throw once more."
+      }
+    },
+    {
+      "result": "yin",
+      "title": "阴杯",
+      "reading": "两面皆弧",
+      "luck": "凶",
+      "plainMeaning": "神明不允，答案是「不宜」。不一定是这件事永远不行，而是此刻不行——时机、方式、或者对象，至少有一样不对。",
+      "advice": "先停一停。想想是不是换个时间、换个做法、或者换个人再推进。真放不下，过阵子换个问法再来问，别今天硬闯。",
+      "en": {
+        "title": "Yin Bei — Divine No",
+        "plainMeaning": "The answer is no — not necessarily forever, but not now. The timing, the method, or the person involved isn't right yet.",
+        "advice": "Pause. Consider changing the timing or the approach before pushing forward. Ask again another day if it still matters."
+      }
+    }
+  ]
+}
